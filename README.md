@@ -18,9 +18,10 @@ I spend my free time tinkering and building small, useful systems. PowerShell is
 
 - **[TrafficWatch](https://github.com/joeymiles/TrafficWatch)** ![Stars](https://img.shields.io/github/stars/joeymiles/TrafficWatch?style=flat&color=gold&cacheSeconds=3600) — Local-first 3D globe of your local PC/Laptop’s live TCP/UDP connections — metadata only, no packet capture, no telemetry.
 - **[PSDocling](https://github.com/joeymiles/PSDocling)** ![Stars](https://img.shields.io/github/stars/joeymiles/PSDocling?style=flat&color=gold&cacheSeconds=3600) — PowerShell + Python Docling document conversion with REST API, processor, and web UI.
-- **[PSNeuron](https://github.com/joeymiles/PSNeuron)** ![Stars](https://img.shields.io/github/stars/joeymiles/PSNeuron?style=flat&color=gold&cacheSeconds=3600) — Educational feed-forward neural net in PowerShell with a WinForms teaching GUI (walk inputs, weights, loss).
+- **[PSNeuron](https://github.com/joeymiles/PSNeuron)** ![Stars](https://img.shields.io/github/stars/joeymiles/PSNeuron?style=flat&color=gold&cacheSeconds=3600) — Watch a small neural network learn, then take it apart: a Windows desktop app in PowerShell with a fast C# engine and two beginner courses.
 - **[PSCsvSQLiteORM](https://github.com/joeymiles/PSCsvSQLiteORM)** ![Stars](https://img.shields.io/github/stars/joeymiles/PSCsvSQLiteORM?style=flat&color=gold&cacheSeconds=3600) — CSV → SQLite mini-ORM for Windows PowerShell 5.1 (catalog, relationships, joins, upserts, migrations).
 - **[cs-learning-hub](https://github.com/joeymiles/cs-learning-hub)** ![Stars](https://img.shields.io/github/stars/joeymiles/cs-learning-hub?style=flat&color=gold&cacheSeconds=3600) — CS Learning Hub: a study app, online or offline, for cryptographic services, with 20 animated lessons, a mind map and quizzes. [Live site](https://joeymiles.github.io/cs-learning-hub/)
+- **[Neural Network Learning Hub](https://github.com/joeymiles/Neural-Network-Learning-Hub)** ![Stars](https://img.shields.io/github/stars/joeymiles/Neural-Network-Learning-Hub?style=flat&color=gold&cacheSeconds=3600) — A free beginner course on neural networks: 16 lessons, real networks to train in your browser, a mind map and quizzes. [Live site](https://joeymiles.github.io/Neural-Network-Learning-Hub/)
 
 ## Connect
 
